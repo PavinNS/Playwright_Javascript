@@ -1,0 +1,117 @@
+// Primitive datatypes -> String, Number, Boolean, Undefined, NULL,BigInt, Symbol
+//non primitive datatypes ->Array, Object
+
+
+//String
+let name="Pavin"
+let name1='Kumar'
+console.log(typeof(name1))
+
+//Number
+
+let age=26;
+let height=170.14
+let salary=500000.75
+console.log(typeof(age))
+console.log(typeof(height))
+console.log(typeof(salary))
+
+//Boolean
+let israining = true;
+let issunny = false;
+console.log(typeof(israining))
+console.log(typeof(issunny))
+
+//Undefined
+let city;
+console.log(typeof(city))
+console.log(city);
+
+//NULL
+let car  = null
+
+console.log(car)
+console.log(typeof(car))
+
+//Bigint
+let phoneno =999999999999999999n;
+console.log(phoneno)
+console.log(typeof(phoneno))
+
+
+//Symbol
+let id = Symbol("Pavin")
+let id1 = Symbol("Pavin")
+
+console.log(id==id1)
+
+
+//Non primitive datatypes ->Array, Object
+
+//Array
+//We can declare array in three ways
+
+//1. Array Literal
+ let fruits = ["Apple","Orange","Banana"]
+ console.log(fruits)
+   fruits.push("Mango");
+    console.log(fruits)
+ 
+ //2. Arrays constructor
+ let animal = new Array("Cat","Cow","Dog")
+  console.log(animal)
+
+  //3. Empty array
+  let birds=[];
+  birds.push("Peacock");
+  birds.push("Hen");
+
+console.log(birds)
+
+// Object
+// key value pairs
+
+let person= {
+    name:"Pavin",
+    age:26,
+    city:"Chennai"
+};
+// dot notation
+console.log(person.name)
+//bracket notation
+console.log(person["age"])
+person.empid=3899
+
+console.log(person)
+delete person.city
+console.log(person)
+
+//Nested objects
+
+let person1= {
+    name:"Pavin",
+    age:26,
+    address:{
+        city:"Chennai",
+        State:"TN"
+    }
+};
+console.log(person1.address.city)
+person1.address.pincode=600125
+
+console.log(person1)
+
+//Array Objects
+
+let person2= [
+   {
+    name:"Pavin",
+    empid:3099
+   },
+   {
+    name:"Usha",
+    empid:4000
+   }
+];
+
+console.log(person2)
